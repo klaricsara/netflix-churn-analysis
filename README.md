@@ -58,6 +58,8 @@ Open the notebooks using Jupyter Notebook or Visual Studio Code.
 | `01_exploratory_analysis.ipynb` | Data understanding, data quality assessment, univariate, bivariate and correlation analysis. |
 | `02_preprocessing.ipynb` | Feature selection, train-test splitting, numerical standardisation and categorical encoding. |
 | `03_classification.ipynb` | Supervised churn classification: comparison of feature sets A (demographics/account) and B (+ engagement), cross-validation, hyperparameter tuning, final test evaluation, permutation importance and export of predictions for clustering integration. |
+| `04_clustering.ipynb` | Unsupervised segmentation of churned training customers: K-Means vs hierarchical (Ward) clustering, choice of k, feature selection for clustering, stability analysis (subsampling, ARI, Jaccard), profile description and assignment of high-risk test customers to behavioural profiles (Step 4C). |
+
 ## Outputs
 
 | File | Description |
@@ -67,3 +69,5 @@ Open the notebooks using Jupyter Notebook or Visual Studio Code.
 | `results/test_results.csv` | Final test-set metrics (set A vs set B). |
 | `results/feature_importance.csv` | Permutation importance of the final model. |
 | `results/predictions_member2.csv` | Test-set churn probabilities and predictions, used for profile assignment (Step 4C). |
+| `results/profiles_member3.csv` | Test-set customers with Member 2's predictions, assigned behavioural profile, distance to the nearest centroid and uncertainty flags (`far`, `uncertain`). |
+| `results/figures/` | Clustering figures (churner distributions, choice of k, clusters, dendrogram) for the report and presentation. |
