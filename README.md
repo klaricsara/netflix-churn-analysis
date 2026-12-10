@@ -40,3 +40,20 @@ https://www.kaggle.com/datasets/zeyadmohamed26/netflix-customer-churn-and-engage
 ## Technologies
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook, GitHub and LaTeX Beamer.
+
+## Installation
+
+Install the required Python libraries by running the following command from the root of the repository:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Open the notebooks using Jupyter Notebook or Visual Studio Code.
+
+## Notebooks
+
+| Notebook | Description |
+|---|---|
+| `01_exploratory_analysis.ipynb` | Data understanding, data quality assessment, univariate, bivariate and correlation analysis. |
+| `02_preprocessing.ipynb` | Feature selection, train-test splitting, numerical standardisation and categorical encoding. |
