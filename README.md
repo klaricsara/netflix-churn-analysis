@@ -57,3 +57,13 @@ Open the notebooks using Jupyter Notebook or Visual Studio Code.
 |---|---|
 | `01_exploratory_analysis.ipynb` | Data understanding, data quality assessment, univariate, bivariate and correlation analysis. |
 | `02_preprocessing.ipynb` | Feature selection, train-test splitting, numerical standardisation and categorical encoding. |
+| `03_classification.ipynb` | Supervised churn classification: comparison of feature sets A (demographics/account) and B (+ engagement), cross-validation, hyperparameter tuning, final test evaluation, permutation importance and export of predictions for clustering integration. |
+## Outputs
+
+| File | Description |
+|---|---|
+| `data/split_indices.csv` | Shared stratified 80/20 train-test split (`random_state=42`), used by all notebooks. |
+| `results/cv_results.csv` | Cross-validation results (4 models × 2 feature sets). |
+| `results/test_results.csv` | Final test-set metrics (set A vs set B). |
+| `results/feature_importance.csv` | Permutation importance of the final model. |
+| `results/predictions_member2.csv` | Test-set churn probabilities and predictions, used for profile assignment (Step 4C). |
