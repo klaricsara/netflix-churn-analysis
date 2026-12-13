@@ -42,9 +42,16 @@ netflix-churn-analysis/
 │   ├── churn_predictions.csv
 │   └── test_profiles.csv
 ├── requirements.txt
+├── netflix-report.pdf                 # final project report
+├── netflix-slides.pdf                 # final project presentation
 └── README.md
 ```
 
+## Project Deliverables
+
+- [Final Report (PDF)](netflix-report.pdf)
+- [Final Presentation (PDF)](netflix-slides.pdf)
+  
 ## Notebooks
 
 The notebooks must be run **in order**, because each one uses files created by the previous ones.
